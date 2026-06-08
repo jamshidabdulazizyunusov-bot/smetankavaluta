@@ -1,0 +1,6 @@
+{
+  "name": "Smetanka Valyuta Service",
+  "description": "Professional in-game currency top-up service (PUBG UC, Steam, Standoff 2, Brawl Stars, CS2, Valorant) with local & global payment gateways, lucky spins, promo codes, direct live support chat, and an interactive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
